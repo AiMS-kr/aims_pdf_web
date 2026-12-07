@@ -9,12 +9,15 @@ import { Footer } from "./component/Footer";
 import { PDFDownloadLink } from "@react-pdf/renderer";
 
 function App() {
-  const [lang, setLang] = useState("ko");
+  const [lang, setLang] = useState("en");
 
   const BT = () => {
     return (
       <div className="BT-div">
-        <PDFDownloadLink document={<PdfDownload lang={lang} />} fileName="aims.pdf">
+        <PDFDownloadLink
+          document={<PdfDownload lang={lang} />}
+          fileName="aims.pdf"
+        >
           <FaFileDownload
             style={{
               pointer: "cursor",
@@ -34,16 +37,16 @@ function App() {
         <div className="Lang-toggle">
           <div className="Lang-buttons">
             <button
-              className={lang === "ko" ? "active" : ""}
-              onClick={() => setLang("ko")}
-            >
-              KR
-            </button>
-            <button
               className={lang === "en" ? "active" : ""}
               onClick={() => setLang("en")}
             >
               EN
+            </button>
+            <button
+              className={lang === "ko" ? "active" : ""}
+              onClick={() => setLang("ko")}
+            >
+              KR
             </button>
           </div>
           <BT />

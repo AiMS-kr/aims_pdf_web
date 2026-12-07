@@ -14,7 +14,7 @@ export const Footer = ({ lang }) => {
       </div>
       <div
         className="Footer-div-right"
-        onClick={() => window.open("https://aimd.ai.kr/company/aims", "_blank")}
+        onClick={() => window.open("https://aims.kr/company/aims", "_blank")}
       >
         <span>{lang === "en" ? "About Us" : "회사소개"}</span>
       </div>
